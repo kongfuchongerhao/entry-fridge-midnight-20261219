@@ -1,5 +1,6 @@
 import os
 
+# The entry: one sentence, written verbatim to entry.txt below.
 LINE = (
     "Opening the fridge at midnight is just checking whether the food "
     "has changed its mind about being ingredients."
